@@ -1,0 +1,5 @@
+pyspark
+python-dotenv
+pyspark==3.5.1
+python-dotenv==1.0.1
+pandas==2.2.2
